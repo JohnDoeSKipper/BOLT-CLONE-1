@@ -22,7 +22,7 @@ Every physics function must return exactly this shape:
 }
 
 ## 3. Pipeline Service (Person 2 → Person 4)
-Base URL: http://localhost:[PORT] ← Person 2: fill in your port number
+Base URL: http://localhost:8001 ← Person 2: fill in your port number
 
 POST /analyze
   Body: multipart/form-data { files, package_type, application }
@@ -32,7 +32,7 @@ GET /lot/{lot_id}
   Returns: Full LotState object (see lib/types.ts)
 
 ## 4. Orchestrator Service (Person 3 → Person 4)
-Base URL: http://localhost:8001
+Base URL: http://localhost:8002
 
 POST /report
   Body: { lot_id: string }
